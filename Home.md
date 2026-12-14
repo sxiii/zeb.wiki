@@ -2,7 +2,7 @@
 
 Welcome to the wiki of the **ZEB Pilot House** project repository.
 
-<a href="images/14_portada_201301_OS_N150_publication.jpg"><img src="images/14_portada_201301_OS_N150_publication.jpg" width="700"/></a>
+[![ZEB Pilot House](images/14_portada_201301_OS_N150_publication.jpg)](images/14_portada_201301_OS_N150_publication.jpg)
 
 ## About the house
 
@@ -10,17 +10,15 @@ Welcome to the wiki of the **ZEB Pilot House** project repository.
 
 ## Wiki pages
 
-| Page | Contents |
-|---|---|
-| [Photos]({Photos}) | Full photo gallery — all 34 images |
-| [Drawings]({Drawings}) | Plans, section, site plan and diagram |
+* [Photos](Photos) — full photo gallery, all 34 images
+* [Drawings](Drawings) — plans, section, site plan and diagram
 
 ## Repository
 
-Main documentation, ZEB project reports (PDF) and the reconstructed 3D model: [github.com/sxiii/zeb](https://github.com/sxiii/zeb) (README in English / [Русский](https://github.com/sxiii/zeb/blob/main/README.ru.md) / [Norsk](https://github.com/sxiii/zeb/blob/main/README.no.md)).
+Main documentation, ZEB project reports (PDF) and the reconstructed 3D model: [github.com/sxiii/zeb](https://github.com/sxiii/zeb) — README in English / [Русский](https://github.com/sxiii/zeb/blob/main/README.ru.md) / [Norsk](https://github.com/sxiii/zeb/blob/main/README.no.md).
 
 ## ⚖️ Copyright & legal notice
 
-- Everything created by the repository owner (reconstructed 3D model, data, scripts, documentation) is released under [The Unlicense](https://github.com/sxiii/zeb/blob/main/LICENSE) — public domain.
-- Third-party materials are **not** covered: photographs (© Bruce Damonte, EVE, Paal-André Schwital, via [ArchDaily](https://www.archdaily.com/773383/zeb-pilot-house-pilot-project-snohetta)) and ZEB project reports remain the property of their rights holders; they were collected from open sources.
-- The 3D model in the repository is a **reconstruction generated with the assistance of Nomic.ai** (Nomic Assistant) based on ZEB Project report no. 33-2017 and may be inaccurate (±0.2–0.3 m). Not for construction or cost estimation.
+* Everything created by the repository owner (reconstructed 3D model, data, scripts, documentation) is released under [The Unlicense](https://github.com/sxiii/zeb/blob/main/LICENSE) — public domain.
+* Third-party materials are **not** covered: photographs (© Bruce Damonte, EVE, Paal-André Schwital, via [ArchDaily](https://www.archdaily.com/773383/zeb-pilot-house-pilot-project-snohetta)) and ZEB project reports remain the property of their rights holders; they were collected from open sources.
+* The 3D model in the repository is a **reconstruction generated with the assistance of Nomic.ai** (Nomic Assistant) based on ZEB Project report no. 33-2017 and may be inaccurate (±0.2–0.3 m). Not for construction or cost estimation.
